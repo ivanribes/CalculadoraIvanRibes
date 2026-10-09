@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="fondo_principal">#2D66B0</color>
+    <color name="azul_claro">#8CBEFF</color>
+    <color name="fondo_teclado">#273B63</color>
+    <color name="texto_oscuro">#130B0B</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="borde">#000000</color>
+    <color name="icono_oscuro">#1E1E1E</color>
+    <color name="boton_salir">#BF5B5B</color>
+    <color name="borde_suave">#33000000</color>
+    <color name="boton_ayuda">#E67E22</color>
+    <color name="boton_historial">#4CAF50</color>
+</resources>

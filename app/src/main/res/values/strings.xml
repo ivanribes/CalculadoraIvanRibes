@@ -1,0 +1,9 @@
+<resources>
+    <string name="welcome">BIENVENID@</string>
+    <string name="app_name">Calculadora</string>
+    <string name="start_subtitle">Una herramienta simple para tus cálculos diarios</string>
+    <string name="creator">Creado por Ivan Ribés</string>
+    <string name="end_title">HASTA PRONTO</string>
+    <string name="bye">ADIÓS</string>
+    <string name="end_subtitle">Esperamos verte de nuevo pronto</string>
+</resources>
