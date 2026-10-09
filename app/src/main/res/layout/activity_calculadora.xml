@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -9,42 +10,35 @@
     android:padding="30dp"
     tools:context=".CalculadoraActivity">
 
-    <LinearLayout
+    
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:layout_height="100dp"
-        android:baselineAligned="false"
-        android:gravity="center_vertical"
-        android:orientation="horizontal">
+        android:layout_height="0dp"
+        android:layout_weight="0.8">
 
         <Button
             android:id="@+id/btnHist"
             style="@style/TeclaCabecera"
             android:backgroundTint="@color/boton_historial"
-            android:text="O" />
-
-        <Space
-            android:layout_width="0dp"
-            android:layout_height="0dp"
-            android:layout_weight="1" />
+            android:text="O"
+            app:layout_constraintStart_toStartOf="parent" />
 
         <Button
             android:id="@+id/btnAyuda"
             style="@style/TeclaCabecera"
             android:backgroundTint="@color/boton_ayuda"
-            android:text="ayuda" />
-
-        <Space
-            android:layout_width="0dp"
-            android:layout_height="0dp"
-            android:layout_weight="1" />
+            android:text="ayuda"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
 
         <Button
             android:id="@+id/btnSalir"
             style="@style/TeclaCabecera"
             android:backgroundTint="@color/boton_salir"
-            android:text="X" />
+            android:text="X"
+            app:layout_constraintEnd_toEndOf="parent" />
 
-    </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
     <TextView
         android:id="@+id/txtOperation"
@@ -58,116 +52,248 @@
         android:layout_height="0dp"
         android:layout_weight="1.5" />
 
-    <GridLayout
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="4.5"
-        android:columnCount="4"
-        android:rowCount="5"
         android:background="@drawable/fondo_teclas"
         android:padding="10dp">
 
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/col1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.25" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/col2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.5" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/col3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.75" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/fila1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.20898438" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/fila2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.40039062" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/fila3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.6" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/fila4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.8" />
+
+        <!-- Fila 0 -->
         <Button
             android:id="@+id/btnDel"
             style="@style/TeclaCalculadora"
-            android:text="←" />
+            android:text="←"
+            app:layout_constraintBottom_toTopOf="@id/fila1"
+            app:layout_constraintEnd_toStartOf="@id/col1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
         <Button
             android:id="@+id/btnAc"
             style="@style/TeclaCalculadora"
-            android:text="AC" />
+            android:text="AC"
+            app:layout_constraintBottom_toTopOf="@id/fila1"
+            app:layout_constraintEnd_toStartOf="@id/col2"
+            app:layout_constraintStart_toStartOf="@id/col1"
+            app:layout_constraintTop_toTopOf="parent" />
 
         <Button
             android:id="@+id/btnPorc"
             style="@style/TeclaCalculadora"
-            android:text="%" />
+            android:text="%"
+            app:layout_constraintBottom_toTopOf="@id/fila1"
+            app:layout_constraintEnd_toStartOf="@id/col3"
+            app:layout_constraintStart_toStartOf="@id/col2"
+            app:layout_constraintTop_toTopOf="parent" />
 
         <Button
             android:id="@+id/btnDiv"
             style="@style/TeclaCalculadora"
-            android:text="/" />
+            android:text="/"
+            app:layout_constraintBottom_toTopOf="@id/fila1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/col3"
+            app:layout_constraintTop_toTopOf="parent" />
 
+        <!-- Fila 1 -->
         <Button
             android:id="@+id/btn7"
             style="@style/TeclaCalculadora"
-            android:text="7" />
+            android:text="7"
+            app:layout_constraintBottom_toTopOf="@id/fila2"
+            app:layout_constraintEnd_toStartOf="@id/col1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/fila1" />
 
         <Button
             android:id="@+id/btn8"
             style="@style/TeclaCalculadora"
-            android:text="8" />
+            android:text="8"
+            app:layout_constraintBottom_toTopOf="@id/fila2"
+            app:layout_constraintEnd_toStartOf="@id/col2"
+            app:layout_constraintStart_toStartOf="@id/col1"
+            app:layout_constraintTop_toTopOf="@id/fila1" />
 
         <Button
             android:id="@+id/btn9"
             style="@style/TeclaCalculadora"
-            android:text="9" />
+            android:text="9"
+            app:layout_constraintBottom_toTopOf="@id/fila2"
+            app:layout_constraintEnd_toStartOf="@id/col3"
+            app:layout_constraintStart_toStartOf="@id/col2"
+            app:layout_constraintTop_toTopOf="@id/fila1" />
 
         <Button
             android:id="@+id/btnMult"
             style="@style/TeclaCalculadora"
-            android:text="*" />
+            android:text="*"
+            app:layout_constraintBottom_toTopOf="@id/fila2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/col3"
+            app:layout_constraintTop_toTopOf="@id/fila1" />
 
+        <!-- Fila 2 -->
         <Button
             android:id="@+id/btn4"
             style="@style/TeclaCalculadora"
-            android:text="4" />
+            android:text="4"
+            app:layout_constraintBottom_toTopOf="@id/fila3"
+            app:layout_constraintEnd_toStartOf="@id/col1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/fila2" />
 
         <Button
             android:id="@+id/btn5"
             style="@style/TeclaCalculadora"
-            android:text="5" />
+            android:text="5"
+            app:layout_constraintBottom_toTopOf="@id/fila3"
+            app:layout_constraintEnd_toStartOf="@id/col2"
+            app:layout_constraintStart_toStartOf="@id/col1"
+            app:layout_constraintTop_toTopOf="@id/fila2" />
 
         <Button
             android:id="@+id/btn6"
             style="@style/TeclaCalculadora"
-            android:text="6" />
+            android:text="6"
+            app:layout_constraintBottom_toTopOf="@id/fila3"
+            app:layout_constraintEnd_toStartOf="@id/col3"
+            app:layout_constraintStart_toStartOf="@id/col2"
+            app:layout_constraintTop_toTopOf="@id/fila2" />
 
         <Button
             android:id="@+id/btnMinus"
             style="@style/TeclaCalculadora"
-            android:text="-" />
+            android:text="-"
+            app:layout_constraintBottom_toTopOf="@id/fila3"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/col3"
+            app:layout_constraintTop_toTopOf="@id/fila2" />
 
+        <!-- Fila 3 -->
         <Button
             android:id="@+id/btn1"
             style="@style/TeclaCalculadora"
-            android:text="1" />
+            android:text="1"
+            app:layout_constraintBottom_toTopOf="@id/fila4"
+            app:layout_constraintEnd_toStartOf="@id/col1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/fila3" />
 
         <Button
             android:id="@+id/btn2"
             style="@style/TeclaCalculadora"
-            android:text="2" />
+            android:text="2"
+            app:layout_constraintBottom_toTopOf="@id/fila4"
+            app:layout_constraintEnd_toStartOf="@id/col2"
+            app:layout_constraintStart_toStartOf="@id/col1"
+            app:layout_constraintTop_toTopOf="@id/fila3" />
 
         <Button
             android:id="@+id/btn3"
             style="@style/TeclaCalculadora"
-            android:text="3" />
+            android:text="3"
+            app:layout_constraintBottom_toTopOf="@id/fila4"
+            app:layout_constraintEnd_toStartOf="@id/col3"
+            app:layout_constraintStart_toStartOf="@id/col2"
+            app:layout_constraintTop_toTopOf="@id/fila3" />
 
         <Button
             android:id="@+id/btnPlus"
             style="@style/TeclaCalculadora"
-            android:text="+" />
+            android:text="+"
+            app:layout_constraintBottom_toTopOf="@id/fila4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/col3"
+            app:layout_constraintTop_toTopOf="@id/fila3" />
 
+        <!-- Fila 4 -->
         <Button
             android:id="@+id/btnDot"
             style="@style/TeclaCalculadora"
-            android:text="." />
+            android:text="."
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/col1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/fila4" />
 
         <Button
             android:id="@+id/btn0"
             style="@style/TeclaCalculadora"
-            android:text="0" />
+            android:text="0"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/col2"
+            app:layout_constraintStart_toStartOf="@id/col1"
+            app:layout_constraintTop_toTopOf="@id/fila4" />
 
         <Button
             android:id="@+id/btnEnter"
             style="@style/TeclaCalculadora"
-            android:text="↵" />
+            android:text="↵"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/col3"
+            app:layout_constraintStart_toStartOf="@id/col2"
+            app:layout_constraintTop_toTopOf="@id/fila4" />
 
         <Button
             android:id="@+id/btnEqual"
             style="@style/TeclaCalculadora"
-            android:text="=" />
+            android:text="="
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/col3"
+            app:layout_constraintTop_toTopOf="@id/fila4" />
 
-    </GridLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
 <!--    <ImageButton-->
 <!--        android:id="@+id/btnVol"-->

@@ -10,31 +10,34 @@
     <style name="Theme.CalculadoraIvanRibes" parent="Base.Theme.CalculadoraIvanRibes" />
 
     <style name="TeclaCalculadora" parent="Widget.Material3.Button">
-        <!-- Tamaño fijo: la celda crece con la pantalla, pero la tecla no -->
-        <item name="android:layout_width">70dp</item>
-        <item name="android:layout_height">70dp</item>
-        <item name="android:layout_gravity">center</item>
-        <item name="android:layout_rowWeight">1</item>
-        <item name="android:layout_columnWeight">1</item>
+        <!-- Tamaño: lo deciden las restricciones del ConstraintLayout, siempre cuadrado -->
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="layout_constraintDimensionRatio">1:1</item>
+        <item name="android:layout_margin">4dp</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
         <item name="android:minWidth">0dp</item>
         <item name="android:minHeight">0dp</item>
-        <item name="android:padding">0dp</item>
+        <item name="android:padding">4dp</item>
         <item name="android:textColor">@color/texto_oscuro</item>
-        <item name="android:textSize">22sp</item>
         <item name="android:fontFamily">@font/iosevka</item>
+        <!-- El texto se escala con el tamaño del botón -->
+        <item name="android:maxLines">1</item>
+        <item name="autoSizeTextType">uniform</item>
+        <item name="autoSizeMinTextSize">10sp</item>
+        <item name="autoSizeMaxTextSize">40sp</item>
         <item name="backgroundTint">@color/azul_claro</item>
+        <!-- Esquinas al 50 % del tamaño: círculo perfecto en cualquier pantalla -->
         <item name="shapeAppearanceOverlay">@style/FormaCirculo</item>
         <item name="strokeColor">@color/borde</item>
         <item name="strokeWidth">2dp</item>
     </style>
 
-    <!-- Botones de la fila superior -->
+    <!-- Botones de la fila superior: tan altos como la fila y cuadrados -->
     <style name="TeclaCabecera" parent="TeclaCalculadora">
-        <item name="android:layout_width">70dp</item>
-        <item name="android:layout_height">70dp</item>
-        <item name="android:textSize">16sp</item>
+        <item name="layout_constraintTop_toTopOf">parent</item>
+        <item name="layout_constraintBottom_toBottomOf">parent</item>
     </style>
 
     <style name="FormaCirculo" parent="">
