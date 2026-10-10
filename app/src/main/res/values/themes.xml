@@ -1,7 +1,7 @@
 <resources xmlns:tools="http://schemas.android.com/tools"
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
-    <!-- Base application theme. -->
+
     <style name="Base.Theme.CalculadoraIvanRibes" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="android:fontFamily">@font/iosevka</item>
         <item name="fontFamily">@font/iosevka</item>
@@ -10,7 +10,6 @@
     <style name="Theme.CalculadoraIvanRibes" parent="Base.Theme.CalculadoraIvanRibes" />
 
     <style name="TeclaCalculadora" parent="Widget.Material3.Button">
-        <!-- Tamaño: lo deciden las restricciones del ConstraintLayout, siempre cuadrado -->
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">0dp</item>
         <item name="layout_constraintDimensionRatio">1:1</item>
@@ -22,22 +21,43 @@
         <item name="android:padding">4dp</item>
         <item name="android:textColor">@color/texto_oscuro</item>
         <item name="android:fontFamily">@font/iosevka</item>
-        <!-- El texto se escala con el tamaño del botón -->
         <item name="android:maxLines">1</item>
         <item name="autoSizeTextType">uniform</item>
         <item name="autoSizeMinTextSize">10sp</item>
         <item name="autoSizeMaxTextSize">40sp</item>
         <item name="backgroundTint">@color/azul_claro</item>
-        <!-- Esquinas al 50 % del tamaño: círculo perfecto en cualquier pantalla -->
         <item name="shapeAppearanceOverlay">@style/FormaCirculo</item>
         <item name="strokeColor">@color/borde</item>
         <item name="strokeWidth">2dp</item>
     </style>
 
-    <!-- Botones de la fila superior: tan altos como la fila y cuadrados -->
     <style name="TeclaCabecera" parent="TeclaCalculadora">
         <item name="layout_constraintTop_toTopOf">parent</item>
         <item name="layout_constraintBottom_toBottomOf">parent</item>
+    </style>
+
+    <style name="Pantalla">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:background">@drawable/fondo_pantalla</item>
+        <item name="android:gravity">end|center_vertical</item>
+        <item name="android:textColor">@color/texto_oscuro</item>
+        <item name="android:fontFamily">@font/iosevka</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">start</item>
+        <item name="autoSizeTextType">uniform</item>
+    </style>
+
+    <style name="PantallaOperacion" parent="Pantalla">
+        <item name="autoSizeMinTextSize">12sp</item>
+        <item name="autoSizeMaxTextSize">24sp</item>
+    </style>
+
+    <style name="PantallaResultado" parent="Pantalla">
+        <item name="android:textStyle">bold</item>
+        <item name="autoSizeMinTextSize">20sp</item>
+        <item name="autoSizeMaxTextSize">64sp</item>
     </style>
 
     <style name="FormaCirculo" parent="">
