@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="fondo_principal">#2D66B0</color>
-    <color name="azul_claro">#8CBEFF</color>
-    <color name="fondo_teclado">#273B63</color>
-    <color name="texto_oscuro">#130B0B</color>
-    <color name="blanco">#FFFFFF</color>
-    <color name="borde">#000000</color>
-    <color name="icono_oscuro">#1E1E1E</color>
-    <color name="boton_salir">#BF5B5B</color>
-    <color name="borde_suave">#33000000</color>
-    <color name="boton_ayuda">#E67E22</color>
-    <color name="boton_historial">#4CAF50</color>
+    <color name="color_background">#2D66B0</color>
+    <color name="color_surface">#8CBEFF</color>
+    <color name="color_keypad_background">#273B63</color>
+    <color name="color_history">#6CAF50</color>
+    <color name="color_help">#E67E22</color>
+    <color name="color_exit">#BF5B5B</color>
+    <color name="color_text_heading">#FFFFFF</color>
+    <color name="color_text_secondary">#8CBEFF</color>
+    <color name="color_text_on_surface">#130B0B</color>
+    <color name="color_text_key">#000000</color>
+    <color name="color_text_display">#130B0B</color>
+    <color name="color_icon">#1E1E1E</color>
+    <color name="color_border_surface">#000000</color>
+    <color name="color_border_key">#000000</color>
+    <color name="color_border_key_secondary">#33000000</color>
+    <color name="color_border_keypad">#000000</color>
+    <color name="color_border_controls">#130B0B</color>
 </resources>

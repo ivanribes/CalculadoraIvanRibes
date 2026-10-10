@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/fondo_principal"
+    android:background="@color/color_background"
     android:orientation="vertical"
     android:paddingTop="50dp"
     android:paddingHorizontal="30dp"
@@ -18,7 +18,7 @@
         android:layout_gravity="center_horizontal"
         android:layout_marginTop="40dp"
         android:text="@string/end_title"
-        android:textColor="@color/azul_claro"
+        android:textColor="@color/color_text_secondary"
         android:textSize="24sp"
         android:textStyle="bold" />
 
@@ -29,7 +29,7 @@
         android:layout_gravity="center_horizontal"
         android:gravity="center"
         android:text="@string/bye"
-        android:textColor="@color/blanco"
+        android:textColor="@color/color_text_heading"
         android:textSize="40sp"
         android:textStyle="bold" />
 
@@ -40,7 +40,7 @@
         android:layout_gravity="center_horizontal"
         android:text="@string/end_subtitle"
         android:textAlignment="center"
-        android:textColor="@color/azul_claro"
+        android:textColor="@color/color_text_secondary"
         android:textSize="18sp" />
 
     <Space
@@ -68,15 +68,15 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:backgroundTint="@color/azul_claro"
-
+        android:backgroundTint="@color/color_surface"
         android:text="VOLVER AL INICIO ←"
-        android:textColor="@color/texto_oscuro"
+        android:textColor="@color/color_text_heading"
         android:textSize="22sp"
         android:textStyle="bold"
         app:cornerRadius="16dp"
-        app:strokeColor="@color/borde"
-        app:strokeWidth="2dp" />
+        app:strokeColor="@color/color_border_surface"
+        app:strokeWidth="2dp"
+        android:onClick="manejarBoton"/>
 
     <Space
         android:layout_width="match_parent"

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_background">#1E1E1E</color>
+    <color name="color_surface">#5B6F8A</color>
+    <color name="color_keypad_background">#2A2A2A</color>
+    <color name="color_history">#5E8C5A</color>
+    <color name="color_help">#8B6A2A</color>
+    <color name="color_exit">#8B4A4A</color>
+    <color name="color_text_heading">#FFFFFF</color>
+    <color name="color_text_secondary">#D7E2F0</color>
+    <color name="color_text_on_surface">#FFFFFF</color>
+    <color name="color_text_key">#FFFFFF</color>
+    <color name="color_text_display">#F5F5F5</color>
+    <color name="color_icon">#F5F5F5</color>
+    <color name="color_border_surface">#33FFFFFF</color>
+    <color name="color_border_key">#33FFFFFF</color>
+    <color name="color_border_key_secondary">#33000000</color>
+    <color name="color_border_keypad">#000000</color>
+    <color name="color_border_controls">#130B0B</color>
+</resources>

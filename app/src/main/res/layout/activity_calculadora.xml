@@ -4,13 +4,11 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/fondo_principal"
+    android:background="@color/color_background"
     android:orientation="vertical"
     android:paddingTop="30dp"
     android:paddingHorizontal="30dp"
     tools:context=".CalculadoraActivity">
-
-
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -22,7 +20,7 @@
         <Button
             android:id="@+id/btnHist"
             style="@style/TeclaCabecera"
-            android:backgroundTint="@color/boton_historial"
+            android:backgroundTint="@color/color_history"
             android:text="O"
             app:layout_constraintStart_toStartOf="parent"
             tools:ignore="MissingConstraints" />
@@ -30,19 +28,21 @@
         <Button
             android:id="@+id/btnAyuda"
             style="@style/TeclaCabecera"
-            android:backgroundTint="@color/boton_ayuda"
+            android:backgroundTint="@color/color_help"
             android:text="ayuda"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            tools:ignore="MissingConstraints" />
+            tools:ignore="MissingConstraints"
+            android:onClick="manejarBoton"/>
 
         <Button
             android:id="@+id/btnSalir"
             style="@style/TeclaCabecera"
-            android:backgroundTint="@color/boton_salir"
+            android:backgroundTint="@color/color_exit"
             android:text="X"
             app:layout_constraintEnd_toEndOf="parent"
-            tools:ignore="MissingConstraints" />
+            tools:ignore="MissingConstraints"
+            android:onClick="manejarBoton"/>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
@@ -292,7 +292,8 @@
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="@id/col3"
-            app:layout_constraintTop_toTopOf="@id/fila4" />
+            app:layout_constraintTop_toTopOf="@id/fila4"
+            android:onClick="manejarBoton"/>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
@@ -300,7 +301,9 @@
         android:id="@+id/btnVol"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:src="@drawable/vol"
+        android:src="@drawable/volume_up"
+        android:scaleType="centerCrop"
+        android:background="@null"
         android:layout_gravity="end"
         android:padding="5dp"
         android:layout_marginVertical="10dp"/>
