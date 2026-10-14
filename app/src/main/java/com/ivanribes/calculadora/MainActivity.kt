@@ -15,6 +15,7 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
         val btnEmpezar = findViewById<Button>(R.id.btnEmpezar)
+
         btnEmpezar.setOnClickListener {
             reproducirSonido(this, true)
             val intent = Intent(this, CalculadoraActivity::class.java)

@@ -17,46 +17,63 @@
         android:layout_marginBottom="12dp"
         android:layout_weight="0.8">
 
-        <Button
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnHist"
             style="@style/TeclaCabecera"
             android:backgroundTint="@color/color_history"
-            android:text="O"
+            android:contentDescription="Historial"
+            android:padding="0dp"
+            android:text=""
+            android:onClick="manejarBoton"
+            app:icon="@drawable/historial"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:iconSize="40dp"
             app:layout_constraintStart_toStartOf="parent"
             tools:ignore="MissingConstraints" />
 
-        <Button
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnAyuda"
             style="@style/TeclaCabecera"
             android:backgroundTint="@color/color_help"
-            android:text="ayuda"
+            android:contentDescription="Ayuda"
+            android:padding="0dp"
+            android:text=""
+            android:onClick="manejarBoton"
+            app:icon="@drawable/ayuda"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:iconSize="40dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            tools:ignore="MissingConstraints"
-            android:onClick="manejarBoton"/>
+            tools:ignore="MissingConstraints" />
 
-        <Button
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSalir"
             style="@style/TeclaCabecera"
             android:backgroundTint="@color/color_exit"
-            android:text="X"
+            android:contentDescription="Salir"
+            android:padding="0dp"
+            android:text=""
+            android:onClick="manejarBoton"
+            app:icon="@drawable/salir"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:iconSize="40dp"
             app:layout_constraintEnd_toEndOf="parent"
-            tools:ignore="MissingConstraints"
-            android:onClick="manejarBoton"/>
+            tools:ignore="MissingConstraints" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
     <TextView
         android:id="@+id/txtOperation"
         style="@style/PantallaOperacion"
-        android:layout_weight="0.5"
-        />
+        android:layout_weight="0.5" />
 
     <TextView
         android:id="@+id/txtResult"
         style="@style/PantallaResultado"
-        android:layout_weight="1.5"
-        />
+        android:layout_weight="1.5" />
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -118,6 +135,7 @@
             android:id="@+id/btnDel"
             style="@style/TeclaCalculadora"
             android:text="←"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila1"
             app:layout_constraintEnd_toStartOf="@id/col1"
             app:layout_constraintStart_toStartOf="parent"
@@ -127,6 +145,7 @@
             android:id="@+id/btnAc"
             style="@style/TeclaCalculadora"
             android:text="AC"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila1"
             app:layout_constraintEnd_toStartOf="@id/col2"
             app:layout_constraintStart_toStartOf="@id/col1"
@@ -136,6 +155,7 @@
             android:id="@+id/btnPorc"
             style="@style/TeclaCalculadora"
             android:text="%"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila1"
             app:layout_constraintEnd_toStartOf="@id/col3"
             app:layout_constraintStart_toStartOf="@id/col2"
@@ -145,6 +165,7 @@
             android:id="@+id/btnDiv"
             style="@style/TeclaCalculadora"
             android:text="/"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila1"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="@id/col3"
@@ -154,6 +175,7 @@
             android:id="@+id/btn7"
             style="@style/TeclaCalculadora"
             android:text="7"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila2"
             app:layout_constraintEnd_toStartOf="@id/col1"
             app:layout_constraintStart_toStartOf="parent"
@@ -163,6 +185,7 @@
             android:id="@+id/btn8"
             style="@style/TeclaCalculadora"
             android:text="8"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila2"
             app:layout_constraintEnd_toStartOf="@id/col2"
             app:layout_constraintStart_toStartOf="@id/col1"
@@ -172,6 +195,7 @@
             android:id="@+id/btn9"
             style="@style/TeclaCalculadora"
             android:text="9"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila2"
             app:layout_constraintEnd_toStartOf="@id/col3"
             app:layout_constraintStart_toStartOf="@id/col2"
@@ -181,6 +205,7 @@
             android:id="@+id/btnMult"
             style="@style/TeclaCalculadora"
             android:text="*"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila2"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="@id/col3"
@@ -190,6 +215,7 @@
             android:id="@+id/btn4"
             style="@style/TeclaCalculadora"
             android:text="4"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila3"
             app:layout_constraintEnd_toStartOf="@id/col1"
             app:layout_constraintStart_toStartOf="parent"
@@ -199,6 +225,7 @@
             android:id="@+id/btn5"
             style="@style/TeclaCalculadora"
             android:text="5"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila3"
             app:layout_constraintEnd_toStartOf="@id/col2"
             app:layout_constraintStart_toStartOf="@id/col1"
@@ -208,6 +235,7 @@
             android:id="@+id/btn6"
             style="@style/TeclaCalculadora"
             android:text="6"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila3"
             app:layout_constraintEnd_toStartOf="@id/col3"
             app:layout_constraintStart_toStartOf="@id/col2"
@@ -217,6 +245,7 @@
             android:id="@+id/btnMinus"
             style="@style/TeclaCalculadora"
             android:text="-"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila3"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="@id/col3"
@@ -226,6 +255,7 @@
             android:id="@+id/btn1"
             style="@style/TeclaCalculadora"
             android:text="1"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila4"
             app:layout_constraintEnd_toStartOf="@id/col1"
             app:layout_constraintStart_toStartOf="parent"
@@ -235,6 +265,7 @@
             android:id="@+id/btn2"
             style="@style/TeclaCalculadora"
             android:text="2"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila4"
             app:layout_constraintEnd_toStartOf="@id/col2"
             app:layout_constraintStart_toStartOf="@id/col1"
@@ -244,6 +275,7 @@
             android:id="@+id/btn3"
             style="@style/TeclaCalculadora"
             android:text="3"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila4"
             app:layout_constraintEnd_toStartOf="@id/col3"
             app:layout_constraintStart_toStartOf="@id/col2"
@@ -253,6 +285,7 @@
             android:id="@+id/btnPlus"
             style="@style/TeclaCalculadora"
             android:text="+"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toTopOf="@id/fila4"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="@id/col3"
@@ -262,6 +295,7 @@
             android:id="@+id/btnDot"
             style="@style/TeclaCalculadora"
             android:text="."
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toStartOf="@id/col1"
             app:layout_constraintStart_toStartOf="parent"
@@ -271,6 +305,7 @@
             android:id="@+id/btn0"
             style="@style/TeclaCalculadora"
             android:text="0"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toStartOf="@id/col2"
             app:layout_constraintStart_toStartOf="@id/col1"
@@ -280,6 +315,7 @@
             android:id="@+id/btnEnter"
             style="@style/TeclaCalculadora"
             android:text="↵"
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toStartOf="@id/col3"
             app:layout_constraintStart_toStartOf="@id/col2"
@@ -289,23 +325,25 @@
             android:id="@+id/btnEqual"
             style="@style/TeclaCalculadora"
             android:text="="
+            android:onClick="manejarBoton"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="@id/col3"
-            app:layout_constraintTop_toTopOf="@id/fila4"
-            android:onClick="manejarBoton"/>
+            app:layout_constraintTop_toTopOf="@id/fila4" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
     <ImageButton
         android:id="@+id/btnVol"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:src="@drawable/volume_up"
-        android:scaleType="centerCrop"
-        android:background="@null"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
         android:layout_gravity="end"
+        android:layout_marginVertical="10dp"
+        android:background="@null"
+        android:contentDescription="Activar/Desactivar sonido"
+        android:onClick="manejarBoton"
         android:padding="5dp"
-        android:layout_marginVertical="10dp"/>
+        android:scaleType="centerCrop"
+        android:src="@drawable/volume_up" />
 
 </LinearLayout>

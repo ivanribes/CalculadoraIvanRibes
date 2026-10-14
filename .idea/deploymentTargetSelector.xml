@@ -36,7 +36,7 @@
         <DialogSelection />
       </SelectionState>
       <SelectionState runConfigName="unitTest">
-        <option name="selectionMode" value="DIALOG" />
+        <option name="selectionMode" value="DROPDOWN" />
         <DropdownSelection timestamp="2026-10-10T15:17:18.071613Z">
           <Target type="DEFAULT_BOOT">
             <handle>
